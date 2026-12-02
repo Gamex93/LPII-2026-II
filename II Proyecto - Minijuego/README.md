@@ -46,7 +46,7 @@
 ## 4. Video pitch
 
 Enlace del video en YouTube (máx. 3 minutos):  
-`[PEGAR AQUÍ EL LINK DEL VIDEO EN YOUTUBE]`
+https://youtube.com/shorts/SlfMWmVD8cE?si=F_HB_QCcaXs5co17
 
 ---
 
